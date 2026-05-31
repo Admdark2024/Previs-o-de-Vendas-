@@ -1,0 +1,8 @@
+{
+  "name": "Remix: PrevisSales ",
+  "description": "Sistema multifuncional de previsão de vendas com modelagem Prophet, análise de tendências e consultor inteligente de IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
